@@ -20,15 +20,6 @@ DevOps and Cloud Engineer with 4 years of experience building and running produc
 
 ---
 
-## Certifications
-
-- AWS Solutions Architect Professional
-- AWS DevOps Engineer Professional  
-- AWS SysOps Administrator Associate
-- AWS Cloud Practitioner
-- Certified Kubernetes Administrator (CKA)
-- HashiCorp Terraform Associate
-
 ---
 
 ## What I'm Building
